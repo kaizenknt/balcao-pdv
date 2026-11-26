@@ -1,12 +1,12 @@
 {
   "balcao": {
-    "versao": "1.40.1",
-    "arquivo": "balcao/app-1.40.1.asar",
-    "tamanho": 5466775,
-    "sha256": "5e2313a5a1421b112a71ce40c46ce300a21c1f4e1edf208e0eac83a41842bcfa",
+    "versao": "1.41.0",
+    "arquivo": "balcao/app-1.41.0.asar",
+    "tamanho": 5483131,
+    "sha256": "8806cb5da5036ad3ce9c64b9788f7da90a4d3e5cbbe85a188c06216f74e2547b",
     "electron": "33.2.1",
-    "notas": "O caixa não pede mais NCM. Com a emissão de NFC-e ligada, se algum produto da venda estiver sem NCM, o cupom sai normalmente (e imprime sozinho, se estiver marcado) e a tela só avisa \"Cupom sem nota fiscal\", com o botão \"Emitir a nota\" para fazer depois, se quiser.",
-    "publicadoEm": "2026-10-31T13:39:47Z"
+    "notas": "Ligação com o programa da balança (MGV). Em Ajustes › Caixa e aparelhos › Programa da balança, escolha o arquivo ITENSMGV.TXT do MGV. Preço mudou na balança, muda no Balcão sozinho (e o site recebe o preço novo). Opcional: preço mudou no Balcão, vai para o arquivo da balança. Os produtos se ligam pelo código da balança (PLU) e só o preço passa de um para o outro; a tela mostra as últimas mudanças.",
+    "publicadoEm": "2026-11-26T09:50:30Z"
   },
   "ficha": {
     "versao": "1.8.0",
