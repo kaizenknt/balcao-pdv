@@ -1,12 +1,12 @@
 {
   "balcao": {
-    "versao": "1.43.0",
-    "arquivo": "balcao/app-1.43.0.asar",
-    "tamanho": 5558713,
-    "sha256": "83452df6125d4725a0fed49b3c9013f1506797e1a8d04d975b67933ca0c583f6",
+    "versao": "1.43.1",
+    "arquivo": "balcao/app-1.43.1.asar",
+    "tamanho": 5549685,
+    "sha256": "ba00e47dd0a8a5b239921a77da0308b44cae38cbf7e8a6d0318a658c07a4c430",
     "electron": "33.2.1",
-    "notas": "Visual de teste (Hallmark): papel claro, letra nova, total do caixa numa placa escura e o carimbo \"Pago\" quando a venda fecha. Para ligar: botão A+ › Visual › Teste (Hallmark). Vale só para este computador e volta ao atual no mesmo lugar.",
-    "publicadoEm": "2026-12-06T03:04:50Z"
+    "notas": "Novo visual de teste, feito só com a unslop: cinza neutro, uma cor só (o verde) para a ação principal, letra nova e o total a pagar em destaque. Funciona no claro e no escuro. Para ligar: botão A+ › Visual › Teste. Vale só para este computador.",
+    "publicadoEm": "2026-12-06T03:10:38Z"
   },
   "ficha": {
     "versao": "1.8.0",
