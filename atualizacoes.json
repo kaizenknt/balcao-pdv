@@ -1,12 +1,12 @@
 {
   "balcao": {
-    "versao": "1.42.0",
-    "arquivo": "balcao/app-1.42.0.asar",
-    "tamanho": 5596701,
-    "sha256": "af2852486372564c771292e0c428f6083c2eff54bad55078879a6d45db0592ab",
+    "versao": "1.42.1",
+    "arquivo": "balcao/app-1.42.1.asar",
+    "tamanho": 5602121,
+    "sha256": "65fea60409019d5fe712d0bd4b88ed21c9de46714cdaa3c9779027b15e370b29",
     "electron": "33.2.1",
-    "notas": "Visual novo para testar: clique no botão A+ (embaixo, na barra lateral) e em Visual escolha \"Novo (teste)\". Vale só para o computador onde você ligar e volta ao atual no mesmo lugar. Nada muda no funcionamento.",
-    "publicadoEm": "2026-12-06T00:08:14Z"
+    "notas": "Visual novo refeito para testar: menu em barra no topo, total do caixa como etiqueta amarela de preço, letra nova. Para ligar: botão A+ (na barra de cima ou na lateral) › Visual › Novo (teste). Vale só para este computador e volta ao atual no mesmo lugar.",
+    "publicadoEm": "2026-12-06T00:15:50Z"
   },
   "ficha": {
     "versao": "1.8.0",
