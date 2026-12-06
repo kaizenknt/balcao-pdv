@@ -1,12 +1,12 @@
 {
   "balcao": {
-    "versao": "1.42.1",
-    "arquivo": "balcao/app-1.42.1.asar",
-    "tamanho": 5602121,
-    "sha256": "65fea60409019d5fe712d0bd4b88ed21c9de46714cdaa3c9779027b15e370b29",
+    "versao": "1.42.2",
+    "arquivo": "balcao/app-1.42.2.asar",
+    "tamanho": 5483221,
+    "sha256": "490fbe2b9f8d702df75e3a7a17ab23d7fc2ad09b3db2b9351660bdebeb8fca06",
     "electron": "33.2.1",
-    "notas": "Visual novo refeito para testar: menu em barra no topo, total do caixa como etiqueta amarela de preço, letra nova. Para ligar: botão A+ (na barra de cima ou na lateral) › Visual › Novo (teste). Vale só para este computador e volta ao atual no mesmo lugar.",
-    "publicadoEm": "2026-12-06T00:15:50Z"
+    "notas": "O visual de teste foi retirado: o Balcão fica com o visual de sempre em todos os computadores.",
+    "publicadoEm": "2026-12-06T00:20:29Z"
   },
   "ficha": {
     "versao": "1.8.0",
