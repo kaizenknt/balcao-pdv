@@ -1,12 +1,12 @@
 {
   "balcao": {
-    "versao": "1.42.2",
-    "arquivo": "balcao/app-1.42.2.asar",
-    "tamanho": 5483221,
-    "sha256": "490fbe2b9f8d702df75e3a7a17ab23d7fc2ad09b3db2b9351660bdebeb8fca06",
+    "versao": "1.43.0",
+    "arquivo": "balcao/app-1.43.0.asar",
+    "tamanho": 5558713,
+    "sha256": "83452df6125d4725a0fed49b3c9013f1506797e1a8d04d975b67933ca0c583f6",
     "electron": "33.2.1",
-    "notas": "O visual de teste foi retirado: o Balcão fica com o visual de sempre em todos os computadores.",
-    "publicadoEm": "2026-12-06T00:20:29Z"
+    "notas": "Visual de teste (Hallmark): papel claro, letra nova, total do caixa numa placa escura e o carimbo \"Pago\" quando a venda fecha. Para ligar: botão A+ › Visual › Teste (Hallmark). Vale só para este computador e volta ao atual no mesmo lugar.",
+    "publicadoEm": "2026-12-06T03:04:50Z"
   },
   "ficha": {
     "versao": "1.8.0",
