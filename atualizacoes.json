@@ -1,12 +1,12 @@
 {
   "balcao": {
-    "versao": "1.43.1",
-    "arquivo": "balcao/app-1.43.1.asar",
-    "tamanho": 5549685,
-    "sha256": "ba00e47dd0a8a5b239921a77da0308b44cae38cbf7e8a6d0318a658c07a4c430",
+    "versao": "1.43.2",
+    "arquivo": "balcao/app-1.43.2.asar",
+    "tamanho": 5483207,
+    "sha256": "778e6f40eaa04f95bc2c4b2512c75ecfc953f3f5a9487a74f44c79c35226d5db",
     "electron": "33.2.1",
-    "notas": "Novo visual de teste, feito só com a unslop: cinza neutro, uma cor só (o verde) para a ação principal, letra nova e o total a pagar em destaque. Funciona no claro e no escuro. Para ligar: botão A+ › Visual › Teste. Vale só para este computador.",
-    "publicadoEm": "2026-12-06T03:10:38Z"
+    "notas": "O visual de teste foi retirado. O Balcão fica só com o visual de sempre.",
+    "publicadoEm": "2026-12-07T21:24:47Z"
   },
   "ficha": {
     "versao": "1.8.0",
